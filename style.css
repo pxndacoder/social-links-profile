@@ -1,0 +1,79 @@
+body{
+    font-family: "Inter", sans-serif;
+    background-color: hsl(0, 0%, 8%);
+    color: hsl(0, 0%, 100%);    /* white text for contrast */
+    display: flex;                /* enables flexible alignment */
+    flex-direction: column;       /* stack items vertically */
+    align-items: center;          /* center horizontally */
+    justify-content: center;      /* center vertically */
+    min-height: 100vh;            /* ensure full viewport height */
+    margin: 0;                    /* remove default margin */
+}
+
+main {
+  background-color: hsl(0, 0%, 12%);   /* Grey 800: card background */
+  border-radius: 12px;                 /* From design’s rounded rectangle look */
+  padding: 2rem;                       /* Adequate internal spacing per design preview */
+
+  width: 90%;                          /* Responsive width: fills mobile screens */
+  max-width: 340px;                    /* At desktop size, card remains narrow (brief: 375 → 1440 px) */
+
+  text-align: center;                  /* All content centered in design */
+  box-sizing: border-box;              /* Ensures padding doesn’t increase total width */
+}
+
+main img{
+    width: 80px;                     /* Fixed size per design */
+    height: 80px;                    /* Fixed size per design */
+    border-radius: 50%;              /* Circular image */
+    object-fit: cover;              /* Ensures image covers the area without distortion */
+    margin-bottom: 1.5rem;           /* Spacing below image */
+}
+
+main h1 {
+    font-size: 1.4rem;                /* Larger font size for name */
+    font-weight: 700;                  /* Bold weight for emphasis */
+    margin: 0;                     /* Remove default margin */
+}
+
+.location {
+  color: hsl(75, 94%, 57%);  /* “Green” color from style guide */
+  font-weight: 600;          /* Semi‑bold for emphasis */
+  margin-top: 0.25rem;       /* Visually tight spacing under name */
+  font-size: 0.9rem;         /* Slightly smaller than heading/body */
+}
+
+.bio{
+  color: hsl(0, 0%, 80%); /* Light grey for secondary text */
+  font-size: 0.9rem;            /* Slightly smaller than heading/body */
+  margin: 1.2rem 0 1.8rem; /* Spacing above and below bio */
+}
+
+ul {
+    list-style: none;                   /* Remove default list styling */
+    display: flex;                     /* Flexbox for horizontal layout */
+    gap: 0.8rem;                      /* Spacing between list items */
+    flex-direction: column;
+    padding: 0;                        /* Remove default padding */
+    margin: 0; 
+}
+
+ul li a {
+  display: block;              /* Makes entire area clickable */
+  text-decoration: none;       /* Removes underline */
+  background-color: hsl(0, 0%, 20%); /* Grey 700 (style guide) */
+  color: hsl(0, 0%, 100%);     /* White text (style guide) */
+  padding: 0.75rem;            /* Finger‑friendly touch area */
+  border-radius: 8px;          /* Slight rounding (visual match) */
+  font-weight: 600;            /* Semi‑bold for contrast */
+  transition: background-color 0.2s ease, color 0.2s ease;
+  /* ↑ Smooth hover animation (implied interaction feedback) */
+}
+
+ul li a:hover, 
+ul li a:focus { 
+  background-color: hsl(75, 94%, 57%); /* Green accent (style guide) */
+  color: hsl(0, 0%, 8%);               /* Grey 900 → readable on green */
+  /* These colors invert the normal scheme,
+     matching how the design “pops” on hover */
+}
